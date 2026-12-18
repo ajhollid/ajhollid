@@ -89,14 +89,14 @@ Other                      29 hrs 43 mins        ▒░░░░░░░░░�
 
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#4407](https://github.com/bluewave-labs/Checkmate/pull/4407) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
-2. 💪 Opened PR [#4407](https://github.com/bluewave-labs/Checkmate/pull/4407) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
-3. 🎉 Merged PR [#4406](https://github.com/bluewave-labs/Checkmate/pull/4406) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
-4. 💪 Opened PR [#4406](https://github.com/bluewave-labs/Checkmate/pull/4406) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
-5. 🎉 Merged PR [#4405](https://github.com/bluewave-labs/Checkmate/pull/4405) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
-6. 💪 Opened PR [#4405](https://github.com/bluewave-labs/Checkmate/pull/4405) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
-7. 🎉 Merged PR [#4404](https://github.com/bluewave-labs/Checkmate/pull/4404) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
-8. 💪 Opened PR [#4404](https://github.com/bluewave-labs/Checkmate/pull/4404) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
-9. 🎉 Merged PR [#4403](https://github.com/bluewave-labs/Checkmate/pull/4403) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
-10. 💪 Opened PR [#4403](https://github.com/bluewave-labs/Checkmate/pull/4403) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
+1. 🎉 Merged PR [#4410](https://github.com/bluewave-labs/Checkmate/pull/4410) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
+2. 💪 Opened PR [#4410](https://github.com/bluewave-labs/Checkmate/pull/4410) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
+3. 🎉 Merged PR [#4409](https://github.com/bluewave-labs/Checkmate/pull/4409) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
+4. 💪 Opened PR [#4409](https://github.com/bluewave-labs/Checkmate/pull/4409) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
+5. 🎉 Merged PR [#4407](https://github.com/bluewave-labs/Checkmate/pull/4407) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
+6. 💪 Opened PR [#4407](https://github.com/bluewave-labs/Checkmate/pull/4407) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
+7. 🎉 Merged PR [#4406](https://github.com/bluewave-labs/Checkmate/pull/4406) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
+8. 💪 Opened PR [#4406](https://github.com/bluewave-labs/Checkmate/pull/4406) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
+9. 🎉 Merged PR [#4405](https://github.com/bluewave-labs/Checkmate/pull/4405) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
+10. 💪 Opened PR [#4405](https://github.com/bluewave-labs/Checkmate/pull/4405) in [bluewave-labs/Checkmate](https://github.com/bluewave-labs/Checkmate)
 <!--END_SECTION:activity-->
